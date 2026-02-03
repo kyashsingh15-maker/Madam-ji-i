@@ -130,7 +130,7 @@ let answers = {
 };
 
 const questions = [
-  { q: "Will you be my Valentine ? ❤️", type: "yesno" },
+  { q: "Will you be my Valentine ?  🥰 ❤️", type: "yesno" },
   { q: "Kya aap meri life mein hamesha ke liye rehna chahti ho? 🫶", type: "input" },
   { q: "And who is closest to your heart? (Either Parents?) 💞", type: "input" },
   { q: "Mujhme aapko kya kya achcha lagta hai? ✨", type: "input" },
